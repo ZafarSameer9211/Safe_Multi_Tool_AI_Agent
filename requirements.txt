@@ -1,0 +1,9 @@
+langchain>=1.0
+langchain-core>=1.0
+langgraph>=1.0
+pydantic>=2.5
+matplotlib>=3.7
+jupyter
+nbformat
+ipykernel
+streamlit>=1.30
